@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios JavaScript</title>
+</head>
+<body>
+    <h1>Exercícios JavaScript</h1>
+
+    <!-- 1) Par ou Ímpar -->
+    <h2>1 Par ou Ímpar</h2>
+    <input type="number" id="numero">
+    <button onclick="parImpar()">Verificar</button>
+    <p id="res1"></p>
+
+    <!-- 2) Divisão -->
+    <h2>2 Divisão</h2>
+    <input type="number" id="num1" placeholder="Primeiro número">
+    <input type="number" id="num2" placeholder="Segundo número">
+    <button onclick="dividir()">Dividir</button>
+    <p id="res2"></p>
+
+    <!-- 3) Maior número -->
+    <h2>3 Maior número</h2>
+    <input type="number" id="n1">
+    <input type="number" id="n2">
+    <input type="number" id="n3">
+    <button onclick="maior()">Verificar Maior</button>
+    <p id="res3"></p>
+
+    <!-- 4) Ordem crescente -->
+    <h2>4 Ordem crescente</h2>
+    <input type="number" id="o1">
+    <input type="number" id="o2">
+    <input type="number" id="o3">
+    <button onclick="ordenar()">Ordenar</button>
+    <p id="res4"></p>
+
+<script>
+    // 1) Par ou Ímpar
+    function parImpar() {
+        let numero = parseInt(document.getElementById("numero").value);
+
+        if (numero % 2 === 0) {
+            document.getElementById("res1").innerHTML = "Número PAR";
+        } else {
+            document.getElementById("res1").innerHTML = "Número ÍMPAR";
+        }
+    }
+
+    // 2) Divisão
+    function dividir() {
+        let num1 = parseFloat(document.getElementById("num1").value);
+        let num2 = parseFloat(document.getElementById("num2").value);
+
+        if (num2 !== 0) {
+            document.getElementById("res2").innerHTML = "Resultado: " + (num1 / num2);
+        } else {
+            document.getElementById("res2").innerHTML = "Divisão impossível!";
+        }
+    }
+
+    // 3) Maior número
+    function maior() {
+        let n1 = parseFloat(document.getElementById("n1").value);
+        let n2 = parseFloat(document.getElementById("n2").value);
+        let n3 = parseFloat(document.getElementById("n3").value);
+
+        let maior = Math.max(n1, n2, n3);
+
+        document.getElementById("res3").innerHTML = "Maior número: " + maior;
+    }
+
+    // 4) Ordem crescente
+    function ordenar() {
+        let o1 = parseFloat(document.getElementById("o1").value);
+        let o2 = parseFloat(document.getElementById("o2").value);
+        let o3 = parseFloat(document.getElementById("o3").value);
+
+        let numeros = [o1, o2, o3];
+        numeros.sort(function(a, b) {
+            return a - b;
+        });
+
+        document.getElementById("res4").innerHTML = "Ordem crescente: " + numeros.join(", ");
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Nesta atividade, criei uma página em HTML com JavaScript para verificar número par ou ímpar, fazer divisão com validação de zero, descobrir o maior entre três números e ordenar três valores em ordem crescente.
+ 
+Utilizei estruturas condicionais (if/else) e array com sort() para resolver os problemas. Tive um pouco de ajuda com inteligência artificial para organizar o código, mas busquei entender a lógica para aprender melhor.
